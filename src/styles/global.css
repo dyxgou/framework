@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-play: var(--font-play);
+  --font-inter: var(--font-inter);
+}

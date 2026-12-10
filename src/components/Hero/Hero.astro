@@ -1,0 +1,32 @@
+---
+import Logo from "./Logo.astro";
+import ContactUs from "./ContactUs.astro";
+import { HERO_SECTION_ID } from "@/utils/sections";
+---
+
+<main
+	class="bg-[url(/sky.avif)] bg-no-repeat bg-cover bg-center h-full rounded-2xl
+         grid content-center text-black"
+	id={HERO_SECTION_ID}
+>
+	<div class="h-full text-center flex items-center flex-col px-2">
+		<Logo />
+		<h1
+			class="font-play font-medium italic mt-6 text-4xl md:text-5xl lg:text-7xl
+      leading-[1.04] tracking-[-.055em]"
+		>
+			Tus ideas sobre la mesa.<br>
+			Nosotros les damos forma.
+		</h1>
+		<p class="font-inter mt-6 text-lg tracking-tighter">
+			Estrategia y diseño para llegar a nuevos mercados.
+		</p>
+
+		<div class="mt-[1.15rem] flex flex-wrap items-center justify-center gap-4">
+			<ContactUs icon />
+			<a class="rounded-xl bg-white px-5 py-3 text-slate-900" href="#desktop"
+				>Conoce más</a
+			>
+		</div>
+	</div>
+</main>
