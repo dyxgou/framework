@@ -3,4 +3,6 @@
 @theme {
   --font-play: var(--font-play);
   --font-inter: var(--font-inter);
+  --color-midnight: #251f47;
+  --color-action: #ffba08;
 }
